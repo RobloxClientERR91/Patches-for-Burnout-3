@@ -1,4 +1,5 @@
 [Aftertouch\Sin choque forzado por IA chocada]
+author=Fresh_Burnout3Gamer + Claude
 description=Al tocar el auto chocado de una IA no te manda al choque forzado (contacto fisico normal; tu aftertouch contra la IA no cambia)
 // Gancho en 0x1AF450 (rutina de choque entre autos). t0 = estructura de contacto (en la pila); su +0x0C = piloto del otro auto.
 // Si la victima es el jugador 0 y el otro piloto (validado contra la tabla 0x64D388, 6 pilotos) ya esta chocado (byte 0x18EA), sale sin hacer nada.
