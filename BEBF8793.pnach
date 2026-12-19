@@ -1,0 +1,34 @@
+[Aftertouch\Sin choque forzado por IA chocada]
+description=Al tocar el auto chocado de una IA no te manda al choque forzado (contacto fisico normal; tu aftertouch contra la IA no cambia)
+// Gancho en 0x1AF450 (rutina de choque entre autos). t0 = estructura de contacto (en la pila); su +0x0C = piloto del otro auto.
+// Si la victima es el jugador 0 y el otro piloto (validado contra la tabla 0x64D388, 6 pilotos) ya esta chocado (byte 0x18EA), sale sin hacer nada.
+// Cueva en 0x469D90..0x469DFF (relleno de ceros, 28 palabras exactas; 0x469E00 ya es dato, no ampliar).
+patch=1,EE,201AF450,extended,0811A764
+patch=1,EE,20469D90,extended,8CA913F4
+patch=1,EE,20469D94,extended,812A19AC
+patch=1,EE,20469D98,extended,15400017
+patch=1,EE,20469D9C,extended,00086D02
+patch=1,EE,20469DA0,extended,39AD001F
+patch=1,EE,20469DA4,extended,15A00014
+patch=1,EE,20469DA8,extended,310D0003
+patch=1,EE,20469DAC,extended,15A00012
+patch=1,EE,20469DB0,extended,3C0B0065
+patch=1,EE,20469DB4,extended,8D0E000C
+patch=1,EE,20469DB8,extended,000E6D02
+patch=1,EE,20469DBC,extended,39AD0006
+patch=1,EE,20469DC0,extended,15A0000D
+patch=1,EE,20469DC4,extended,8D6CD37C
+patch=1,EE,20469DC8,extended,81CD19AC
+patch=1,EE,20469DCC,extended,01AC782B
+patch=1,EE,20469DD0,extended,11E00009
+patch=1,EE,20469DD4,extended,000D6880
+patch=1,EE,20469DD8,extended,016D6821
+patch=1,EE,20469DDC,extended,8DADD388
+patch=1,EE,20469DE0,extended,15AE0005
+patch=1,EE,20469DE4,extended,91CD18EA
+patch=1,EE,20469DE8,extended,11A00003
+patch=1,EE,20469DEC,extended,00000000
+patch=1,EE,20469DF0,extended,03E00008
+patch=1,EE,20469DF4,extended,00001021
+patch=1,EE,20469DF8,extended,0806BD16
+patch=1,EE,20469DFC,extended,27BDEF70
